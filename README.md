@@ -6,7 +6,7 @@
 
 ## 한 권으로 읽기
 
-**[합본 PDF 받기](https://github.com/sean-lab/wxb-comic/releases/latest/download/wxb-comic-full.pdf)** (281쪽, 142MB)
+**[합본 PDF 받기](https://github.com/sean-lab/wxb-comic/releases/latest/download/wxb-comic-full.pdf)** (281쪽, 149MB)
 
 차례의 장 제목을 누르면 그 장으로 넘어갑니다. 끝에 그림에 참고한 사진의 출처가 있습니다.
 
@@ -14,14 +14,14 @@
 
 | | 장 | 쪽 | PDF |
 |---|---|---:|---|
-| 0 | 프롤로그: 점 사이에 선을 긋다 | 12 | [받기](https://github.com/sean-lab/wxb-comic/releases/latest/download/wxb-comic-prologue.pdf) (6MB) |
+| 0 | 프롤로그: 점 사이에 선을 긋다 | 12 | [받기](https://github.com/sean-lab/wxb-comic/releases/latest/download/wxb-comic-prologue.pdf) (7MB) |
 | 1 | 기계는 생각할 수 있는가 | 28 | [받기](https://github.com/sean-lab/wxb-comic/releases/latest/download/wxb-comic-chapter-1.pdf) (15MB) |
 | 2 | 기계가 스스로 배우기 시작하다 | 21 | [받기](https://github.com/sean-lab/wxb-comic/releases/latest/download/wxb-comic-chapter-2.pdf) (12MB) |
 | 3 | 힌튼은 신경망을 포기하지 않았다 | 20 | [받기](https://github.com/sean-lab/wxb-comic/releases/latest/download/wxb-comic-chapter-3.pdf) (11MB) |
 | 4 | 데이터가 규칙이 되다 | 28 | [받기](https://github.com/sean-lab/wxb-comic/releases/latest/download/wxb-comic-chapter-4.pdf) (14MB) |
-| 5 | 신경망, 마침내 눈을 뜨다 | 36 | [받기](https://github.com/sean-lab/wxb-comic/releases/latest/download/wxb-comic-chapter-5.pdf) (18MB) |
-| 6 | 사람에게 배워 사람을 넘어서다 | 25 | [받기](https://github.com/sean-lab/wxb-comic/releases/latest/download/wxb-comic-chapter-6.pdf) (12MB) |
-| 7 | 단어를 하나씩 읽지 않기로 하다 | 27 | [받기](https://github.com/sean-lab/wxb-comic/releases/latest/download/wxb-comic-chapter-7.pdf) (12MB) |
+| 5 | 신경망, 마침내 눈을 뜨다 | 36 | [받기](https://github.com/sean-lab/wxb-comic/releases/latest/download/wxb-comic-chapter-5.pdf) (19MB) |
+| 6 | 사람에게 배워 사람을 넘어서다 | 25 | [받기](https://github.com/sean-lab/wxb-comic/releases/latest/download/wxb-comic-chapter-6.pdf) (13MB) |
+| 7 | 단어를 하나씩 읽지 않기로 하다 | 27 | [받기](https://github.com/sean-lab/wxb-comic/releases/latest/download/wxb-comic-chapter-7.pdf) (13MB) |
 | 8 | 창발 | 26 | [받기](https://github.com/sean-lab/wxb-comic/releases/latest/download/wxb-comic-chapter-8.pdf) (13MB) |
 | 9 | AI, 업무에 참여하다 | 27 | [받기](https://github.com/sean-lab/wxb-comic/releases/latest/download/wxb-comic-chapter-9.pdf) (14MB) |
 | 10 | 육신을 입은 AI | 21 | [받기](https://github.com/sean-lab/wxb-comic/releases/latest/download/wxb-comic-chapter-10.pdf) (12MB) |
@@ -49,6 +49,6 @@
 
 ## *wx + b* in Comics (English summary)
 
-A comic adaptation of *wx + b*, a book on the history of artificial intelligence, from Francis Galton's hand-picked multiplier 1.08 (1886) to large language models and embodied AI. The comics are in Korean. Download the [complete edition](https://github.com/sean-lab/wxb-comic/releases/latest/download/wxb-comic-full.pdf) (281 pages, 142 MB) or individual chapters from the table above. The pictures were drawn with AI image generation tools using real photographs and records as references; the diagrams and lettering were added in code.
+A comic adaptation of *wx + b*, a book on the history of artificial intelligence, from Francis Galton's hand-picked multiplier 1.08 (1886) to large language models and embodied AI. The comics are in Korean. Download the [complete edition](https://github.com/sean-lab/wxb-comic/releases/latest/download/wxb-comic-full.pdf) (281 pages, 149 MB) or individual chapters from the table above. The pictures were drawn with AI image generation tools using real photographs and records as references; the diagrams and lettering were added in code.
 
 © 2026 Sanghyun Park. Licensed under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/): you may copy and share the PDFs unchanged for non-commercial purposes with attribution. See [LICENSE](LICENSE).
