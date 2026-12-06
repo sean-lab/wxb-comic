@@ -41,9 +41,9 @@
 
 ## 저작권
 
-© 2026 Sanghyun Park. All rights reserved.
+© 2026 Sanghyun Park. 이 만화는 [크리에이티브 커먼즈 저작자표시-비영리-변경금지 4.0 국제 라이선스(CC BY-NC-ND 4.0)](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.ko)로 공개합니다.
 
-개인적으로 읽고 이 페이지의 링크를 공유하시는 것은 자유롭게 하셔도 됩니다. 파일을 고쳐 다시 배포하거나 상업적으로 쓰시려면 먼저 연락해 주세요.
+저작자를 밝히면 상업적이지 않은 목적으로 PDF를 그대로 복사하고 나눠 주셔도 됩니다. 내용을 고치거나 일부를 떼어 고쳐 쓴 것을 배포할 수는 없고, 상업적으로 쓰시려면 먼저 연락해 주세요. 라이선스 전문은 [LICENSE](LICENSE)에 있습니다.
 
 ---
 
@@ -51,4 +51,4 @@
 
 A comic adaptation of *wx + b*, a book on the history of artificial intelligence, from Francis Galton's hand-picked multiplier 1.08 (1886) to large language models and embodied AI. The comics are in Korean. Download the [complete edition](https://github.com/sean-lab/wxb-comic/releases/latest/download/wxb-comic-full.pdf) (281 pages, 142 MB) or individual chapters from the table above. The pictures were drawn with AI image generation tools using real photographs and records as references; the diagrams and lettering were added in code.
 
-© 2026 Sanghyun Park. All rights reserved.
+© 2026 Sanghyun Park. Licensed under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/): you may copy and share the PDFs unchanged for non-commercial purposes with attribution. See [LICENSE](LICENSE).
